@@ -1,0 +1,56 @@
+# ============================================================
+# ✅ SkillKart Backend - Spring Boot + Maven + VS Code
+# ============================================================
+
+### Build ###
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IDEs ###
+# STS / Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+### Logs & Temp Files ###
+*.log
+*.tmp
+*.bak
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Environment / Credentials ###
+application.properties
+application.yml
+.env
+
+### Node (for frontend - future) ###
+node_modules/
+build/
